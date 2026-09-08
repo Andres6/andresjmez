@@ -79,9 +79,9 @@
                         <li class="nav-item"><a href="./" class="nav-link acti" id="homeNav">home</a></li>
                         <li class="nav-item"><a href="#aboutlink" class="nav-link" id="aboutNav">about</a></li>
                         <li class="nav-item"><a href="#myprojectsLink" class="nav-link" id="projectsNav">projects</a></li>
+                        <li class="nav-item"><a href="./journal/" class="nav-link" id="journal">trade journal</a></li>
                         <li class="nav-item"><a href="#contactmeLink" class="nav-link" id="contactNav">contact</a></li>
-                        <li class="nav-item"><a href="./fun/" class="nav-link" id="projectsNav">fun</a>
-                        </li>
+                        <li class="nav-item"><a href="./fun/" class="nav-link" id="projectsNav">fun</a></li>
                     </ul>
                 </div>
             </div>
