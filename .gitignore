@@ -1,6 +1,15 @@
+<<<<<<< HEAD
 # OS Generated files #
 
 .DS_store
 .DS_store?
 phpmyadmin/
 reelfeed/twitterapi/index.php
+=======
+# OS Generated files #
+
+.DS_store
+.DS_store?
+phpmyadmin/
+reelfeed/twitterapi/index.php
+>>>>>>> 5af80047fe92e40b69052c908226e848ff5fa0b5

@@ -686,12 +686,20 @@ button.ui-button::-moz-focus-inner {
 .ui-selectmenu-menu {
 	padding: 0;
 	margin: 0;
+<<<<<<< HEAD
 	position: absolute;
+=======
+	position: initial !important;
+>>>>>>> 5af80047fe92e40b69052c908226e848ff5fa0b5
 	top: 0;
 	left: 0;
 	display: none;
 }
 .ui-selectmenu-menu .ui-menu {
+<<<<<<< HEAD
+=======
+	margin: 0 auto;
+>>>>>>> 5af80047fe92e40b69052c908226e848ff5fa0b5
 	overflow: auto;
 	overflow-x: hidden;
 	padding-bottom: 1px;
@@ -706,8 +714,23 @@ button.ui-button::-moz-focus-inner {
 	border: 0;
 }
 .ui-selectmenu-open {
+<<<<<<< HEAD
 	display: block;
 }
+=======
+	display: initial;
+}
+
+.ui-selectmenu-open, .ui-menu {
+	height: 250px;
+}
+
+.ui-menu {
+	max-width: 14em;
+	padding: .4em 1em;
+}
+
+>>>>>>> 5af80047fe92e40b69052c908226e848ff5fa0b5
 .ui-selectmenu-text {
 	display: block;
 	margin-right: 20px;
@@ -1311,3 +1334,13 @@ a.ui-button:active,
 	-webkit-box-shadow: -4px -4px 4px #aaaaaa;
 	box-shadow: -4px -4px 4px #aaaaaa;
 }
+<<<<<<< HEAD
+=======
+
+
+
+
+
+
+
+>>>>>>> 5af80047fe92e40b69052c908226e848ff5fa0b5

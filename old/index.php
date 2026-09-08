@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <?php session_start(); ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -52,3 +53,8 @@
 
 	</body>
 </html>
+=======
+<?php
+echo "PHP 7.4.x running on Apache2 Server (Linux System)";
+echo phpinfo() ?>
+>>>>>>> 5af80047fe92e40b69052c908226e848ff5fa0b5
